@@ -1,7 +1,7 @@
   task_sensor.c (task_sensor.h, task_sensor_attribute.h) 
    Non-Blocking & Update By Time Code -> Sensor Modeling
- 
-  
+
+
 Hay una lista de configuraciones:
 task_sensor_cfg_list define que pines son botones o sensores y que eventos debe disparar 
 task_sensor_dta_list guarda el estado actual de cada boton 

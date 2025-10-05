@@ -5,3 +5,19 @@
    Non-Blocking Code
 
 ...
+
+Hay una lista de configuraciones:
+task_actuator_cfg_t define que pines son salidas de actuadores 
+task_actuator_dta_t guarda el estado actual de cada actuador 
+task_actuator_statechart que actualiza los estados segun lo que lee
+
+task_actuator_init:
+Resetea contadores globales e inicializa el estado de cada actuador como ST_LED_XX_OFF, tambien inicializa el evento como EV_LED_XX_OFF
+
+task_actuator_update:
+Utiliza un tick para ver cuando debe actualizar algo usando condiciones if en esto, Si hay tiempo pendiente decrementa el tick
+ y ejecuta la maquina de estados 
+ 
+task_actuator_statechart:
+Segun el previo estado toma decisiones:
+Cada uno de estos estados hay que codearlo en función de lo que está en el archivo task_actuator.png y task_actuator_attribute.h
